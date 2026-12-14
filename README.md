@@ -6,6 +6,10 @@ A Windows PowerShell tool with a graphical interface (Windows Forms) that create
 
 > The user interface is in German. This documentation is available in English and German.
 
+![AD-Benutzer-Tool v1.1.0 main window](docs/screenshots/ad-benutzer-tool-v1.1.0.png)
+
+*Main window of version 1.1.0 with sample data (domain `firma.local`, no real users).*
+
 ---
 
 ## Contents

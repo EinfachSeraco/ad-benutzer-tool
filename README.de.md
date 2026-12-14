@@ -4,6 +4,10 @@
 
 Ein Windows-PowerShell-Werkzeug mit grafischer Oberfläche (Windows Forms). Es legt neue Active-Directory-Benutzer anhand eines vorhandenen Vorlage-Benutzers an. Dabei übernimmt es die Gruppenmitgliedschaften (Berechtigungen) der Vorlage und auf Wunsch ihre organisatorischen Attribute. Den UPN erzeugt es aus Vor- und Nachname.
 
+![Hauptfenster des AD-Benutzer-Tools v1.1.0](docs/screenshots/ad-benutzer-tool-v1.1.0.png)
+
+*Hauptfenster von Version 1.1.0 mit Beispieldaten (Domäne `firma.local`, keine echten Benutzer).*
+
 ---
 
 ## Inhalt
